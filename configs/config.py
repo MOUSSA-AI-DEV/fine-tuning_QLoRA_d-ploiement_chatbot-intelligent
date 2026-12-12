@@ -14,4 +14,7 @@ from config import (  # noqa: F401
     SEED,
     SYSTEM_PROMPT,
     TEMPERATURES,
+    TEST_PATH,
+    TRAIN_PATH,
+    VAL_PATH,
 )
